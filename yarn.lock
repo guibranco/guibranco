@@ -85,10 +85,10 @@ readme-box@^1.0.0:
   dependencies:
     "@octokit/request" "^5.6.0"
 
-simple-icons@^16.36.0:
-  version "16.36.0"
-  resolved "https://registry.yarnpkg.com/simple-icons/-/simple-icons-16.36.0.tgz#45f50dc2ec8fa7a14b68b6eb1b8ac1c1e4340772"
-  integrity sha512-+VNPPkqSOLidFeSgBKUWX4n50WPpDC09hav+BgS26anIF1oQOlGBb8LvwGR+6fYRjo+B6CiKzNBceMPkSVXANQ==
+simple-icons@^16.39.0:
+  version "16.39.0"
+  resolved "https://registry.yarnpkg.com/simple-icons/-/simple-icons-16.39.0.tgz#c6b0956843e15403284459bcdf545f847c95f1d3"
+  integrity sha512-LHSABBcOUtTnBTclT0cNigYQkcYrJQONMD3E3FTIfkg3i2BOH7y8U8dYJapwxODMLgK5QRNlmKGzLZF1gLE6mQ==
 
 tr46@~0.0.3:
   version "0.0.3"
